@@ -29,7 +29,7 @@ window.CONFIG = {
     kma: 'https://data.kma.go.kr/',
     pyeongchang: 'https://tour.pc.go.kr',
     naju: 'https://www.naju.go.kr/tour',
-    busan: 'https://www.busan.go.kr/index'
+    busan: 'https://www.visitbusan.net/'
   }
 };
 if (typeof module !== 'undefined') module.exports = window.CONFIG;
